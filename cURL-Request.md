@@ -1,0 +1,20 @@
+The request signature must be created with the parameters sorted into the correct order otherwise the request will fail. Here is a guide to the [signing request](http://docs.developer.amazonservices.com/en_US/dev_guide/DG_SigningQueryRequest.html).
+
+The properties needed for the Signature are found in these areas:
+
+* [Sections class]
+  * [signatureMethod]
+  * [signatureVersion]
+  * [feed]
+    * This is derived from the Operation's respective Section name
+  * [method] (this is overwritten in the Operation's class)
+  * [endpoint]
+    * This is derived by matching the ENV parameter "[AMAZON_COUNTRY]" to the corresponding array element in the marketplaces property of the Marketplaces class.
+
+[Sections class]: https://github.com/michaeljberry/AmazonMWSAPI/blob/bcbcf254882fd5159a8b7dd9fdb27c42f4c183e3/src/Sections/Sections.php#L11
+[signatureMethod]: https://github.com/michaeljberry/AmazonMWSAPI/blob/bcbcf254882fd5159a8b7dd9fdb27c42f4c183e3/src/Sections/Sections.php#L18
+[signatureVersion]: https://github.com/michaeljberry/AmazonMWSAPI/blob/bcbcf254882fd5159a8b7dd9fdb27c42f4c183e3/src/Sections/Sections.php#L19
+[feed]: https://github.com/michaeljberry/AmazonMWSAPI/blob/bcbcf254882fd5159a8b7dd9fdb27c42f4c183e3/src/Sections/Sections.php#L21
+[method]: https://github.com/michaeljberry/AmazonMWSAPI/blob/bcbcf254882fd5159a8b7dd9fdb27c42f4c183e3/src/Sections/Sections.php#L22
+[endpoint]: https://github.com/michaeljberry/AmazonMWSAPI/blob/bcbcf254882fd5159a8b7dd9fdb27c42f4c183e3/src/Sections/Sections.php#L25
+[AMAZON_COUNTRY]: https://github.com/michaeljberry/AmazonMWSAPI/blob/bcbcf254882fd5159a8b7dd9fdb27c42f4c183e3/src/.env.example#L4
