@@ -1,1 +1,1 @@
-It's probably safe to assume that you're here to learn more about the inner workings of this package.
+There are several PHP-based API wrappers for Amazon's MWS API, however, I do not feel that they are easy to use or understand. Amazon even has their own PHP library for this API, but it likely appears as a reference in the dictionary under the phrase "Spaghetti Code". Overall, there's an opportunity for a simple to use, easy to understand API wrapper. The goal of this project is to fill that need and simplify working with the Amazon MWS API.
