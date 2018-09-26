@@ -9,8 +9,10 @@ In the [MWS API Documentation], there are different areas to pay attention to:
 * Responses
 * Sections
 * Throttling
+* [Timestamps]
 
 [scratchpad]: https://mws.amazonservices.com/scratchpad/index.html
+[MWS API Documentation]: http://docs.developer.amazonservices.com/en_US/dev_guide/index.html
 [Operations]: https://github.com/michaeljberry/AmazonMWSAPI/wiki/Operations
 [Request]: https://github.com/michaeljberry/AmazonMWSAPI/wiki/Request
-[MWS API Documentation]: http://docs.developer.amazonservices.com/en_US/dev_guide/index.html
+[Timestamps]: http://docs.developer.amazonservices.com/en_US/dev_guide/DG_Timestamps.html
