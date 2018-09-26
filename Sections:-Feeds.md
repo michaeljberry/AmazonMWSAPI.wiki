@@ -1,6 +1,6 @@
 Here are the Operations associated with Feeds:
 
-* [CancelFeedSubmissions](#cancelfeedsubmissions)
+* [CancelFeedSubmissions](#CancelFeedSubmissions)
 * GetFeedSubmissionCount
 * GetFeedSubmissionList
 * GetFeedSubmissionListByNextToken
