@@ -1,6 +1,7 @@
-The request signature must be created with the parameters sorted into the correct order otherwise the request will fail. Here is a guide to the [signing request](http://docs.developer.amazonservices.com/en_US/dev_guide/DG_SigningQueryRequest.html).
+## Signature
+The request's signature parameters must be sorted into the correct order otherwise the request will fail. Here is a guide to the [signing request](http://docs.developer.amazonservices.com/en_US/dev_guide/DG_SigningQueryRequest.html).
 
-The properties needed for the Signature are found in these areas:
+The parameters needed for the Signature are found in these areas:
 
 * [Sections class]
   * [signatureMethod]
@@ -10,6 +11,12 @@ The properties needed for the Signature are found in these areas:
   * [method] (this is overwritten in the Operation's class)
   * [endpoint]
     * This is derived by matching the ENV parameter "[AMAZON_COUNTRY]" to the corresponding array element in the marketplaces property of the Marketplaces class.
+* Operation's parent Section
+  * feedType
+  * feedContent
+  * versionDate
+* Operation
+  * method (this overwrites the Sections Class method property above)
 
 [Sections class]: https://github.com/michaeljberry/AmazonMWSAPI/blob/bcbcf254882fd5159a8b7dd9fdb27c42f4c183e3/src/Sections/Sections.php#L11
 [signatureMethod]: https://github.com/michaeljberry/AmazonMWSAPI/blob/bcbcf254882fd5159a8b7dd9fdb27c42f4c183e3/src/Sections/Sections.php#L18
